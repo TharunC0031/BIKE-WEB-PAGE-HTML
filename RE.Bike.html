@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Showroom</title>
+     <link rel="stylesheet" href="RE.Bike.css">
+</head>
+<body>
+    <div id = "container"> 
+        <header>
+    <nav>
+        <a href = "#home" class = "home">Home</a>
+        <a href = "#specs">Specificaitons</a>
+        <a href = "#gallery">Gallery</a>
+        <a href = "#about">About Us</a>
+        <a href = "#video">Videos</a>
+        <a href = "#contact">Contact Us</a>
+    </nav>
+    </header>
+    </div>
+
+    <section id = "home">
+        <h1>Welcome to XYZ Motors</h1>
+        <p>Find your Dream Bike with us!</p>
+    </section>
+    <section id = "specs">
+        <h2>Bike Collections</h2>
+        <div class = "bikeimg">
+            <div id = "bike">
+                <img src = "re1.jpeg" alt = "bike1">
+                <h3>Royal Enfield Hunter 450</h3>
+                <p>Price- Rs.2,10,000/-</p>
+                <button onclick="addtocart('Royal Enfield Hunter 450')">Cart</button>
+            </div>
+            <div id = "bike">
+                <img src = "re2.jpg" alt = "bike2">
+                <h3>Royal Enfield Meteor 350</h3>
+                <p>Price- Rs.2,30,000/-</p>
+                <button onclick="addtocart('Royal Enfield Meteor 350')">Cart</button>
+            </div>
+            <div id = "bike">
+               <img src = "re3.jpg" alt = "bike3"> 
+               <h3>Royal Enfield Hunter 650</h3>
+                <p>Price- Rs.2,40,000/-</p>
+                <button onclick="addtocart('Royal Enfield Hunter 650')">Cart</button>
+            </div >
+            <div id = "bike">
+                 <img src = "re11.jpg" alt = "bike4">
+                 <h3>Royal Enfield Classic</h3>
+                <p>Price- Rs.2,68,000/-</p>
+                <button onclick="addtocart('Royal Enfield Classic')">Cart</button>
+            </div >
+            
+            <div id = "bike">
+                 <img src = "rebullet.jpeg" alt = "bike5">
+                 <h3>Royal Enfield Bullet 350</h3>
+                <p>Price- Rs.2,10,000/-</p>
+                <button onclick="addtocart('Royal Enfield Bullet 350')">Cart</button>
+            </div>
+            <div id = "bike">
+                <img src = "rehimalayan.jpeg" alt = "bike6">
+                <h3>Royal Enfield Himalayan</h3>
+                <p>Price- Rs.3,10,000/-</p>
+                <button onclick="addtocart('Royal Enfield Himalayan')">Cart</button>
+            </div>
+            <div id = "bike">
+                <img src = "reinterceptor.jpeg" alt = "bike7">
+                <h3>Royal Enfield Interceptor</h3>
+                <p>Price- Rs.4,00,000/-</p>
+                <button onclick="addtocart('Royal Enfield Interceptor')">Cart</button>
+            </div>
+            <div id = "bike">
+                <img src = "rescram.jpeg" alt = "bike8">
+                <h3>Royal Enfield Scram</h3>
+                <p>Price- Rs.2,35,000/-</p>
+                <button onclick="addtocart('Royal Enfield Scram')">Cart</button>
+            </div>
+       
+
+            <h3 id = "cartitems">Cart : Empty</h3>
+        </div>
+    </section>
+
+    <section>
+        <h2>Available Bikes</h2>
+        <div>
+            <input type="text" id = "searchbox" placeholder="Search Bikes">
+        </div>
+        <div id="bikelist">
+            <div id="bikecard" dataname = "Royal Enfield Hunter 450">
+                <img src = "re1.jpeg" alt = "bike1">
+                <h3>Royal Enfield Hunter 450</h3>
+                <p>Price- Rs.2,10,000/-</p>
+               
+            </div>
+            <div id = "bikecard" dataname = "Royal Enfield Meteor 350">
+                <img src = "re2.jpg" alt = "bike2">
+                <h3>Royal Enfield Meteor 350</h3>
+                <p>Price- Rs.2,30,000/-</p>
+                
+            </div>
+            <div id = "bikecard" dataname = "Royal Enfield Hunter 650">
+               <img src = "re3.jpg" alt = "bike3"> 
+               <h3>Royal Enfield Hunter 650</h3>
+                <p>Price- Rs.2,40,000/-</p>
+                
+            </div >
+            <div id = "bikecard" dataname = "Royal Enfield Classic">
+                 <img src = "re11.jpg" alt = "bike4">
+                 <h3>Royal Enfield Classic</h3>
+                <p>Price- Rs.2,68,000/-</p>
+               
+            </div >
+            <div id = "bikecard" dataname = "Royal Enfield Bullet 350">
+                 <img src = "rebullet.jpeg" alt = "bike5">
+                 <h3>Royal Enfield Bullet 350</h3>
+                <p>Price- Rs.2,10,000/-</p>
+                
+            </div>
+            <div id = "bikecard" dataname = "Royal Enfield Himalayan">
+                <img src = "rehimalayan.jpeg" alt = "bike6">
+                <h3>Royal Enfield Himalayan</h3>
+                <p>Price- Rs.3,10,000/-</p>
+                
+            </div>
+            <div id = "bikecard" dataname = "Royal Enfield Interceptor">
+                <img src = "reinterceptor.jpeg" alt = "bike7">
+                <h3>Royal Enfield Interceptor</h3>
+                <p>Price- Rs.4,00,000/-</p>
+                
+            </div>
+            <div id = "bikecard" dataname = "Royal Enfield Scram">
+                <img src = "rescram.jpeg" alt = "bike8">
+                <h3>Royal Enfield Scram</h3>
+                <p>Price- Rs.2,35,000/-</p>
+                
+            </div>
+ 
+
+        </div>
+    </section>
+    <footer >
+        <div class = "fright">
+
+    <section id  = "contactform">
+        <h2>Contact Us</h2>
+        <p>&copy; 2025 Royal Enfield. <br> *T&C apply.</p>
+    </div>
+    <div class="fleft">
+        <a href="tel:8508643871">Mobile</a>  
+        <p>For assistance on all things Enfield, contact us at: 91 8508643871
+<br>(For Roadside Assistance (RSA) 24X7): 91 8508643871
+<br>For Customer Support ( 9 am - 9 pm ): kc.tharun2004@gmail.com</p>      
+        <br>
+        <form action = "mailto:xyzreshowroom@gmail.com" >
+            <input type = "text" placeholder = "Enter Your Name" id = "formname">
+            <button type="submit" >Contact Us</button>
+
+        </form>
+    </div>
+    </section>
+    
+    
+</body>
+<script>
+    let cart = [];
+    function addtocart(bikename) {
+        cart.push(bikename);
+        document.getElementById("cartitems").innerText= "Cart :" +cart.join(",");
+    }
+
+    document.getElementById("searchbox").addEventListener("keyup",
+        function(){
+            let filter = this.value.toLowerCase();
+            let bikes = document.querySelectorAll(".bikecard");   //Array of bikes[total bike list]
+            bikes.forEach(bike =>{
+                let name = bike.getAttribute("dataname").toLowerCase();
+                bike.style.display = name.includes(filter)? "block" : "none";
+            })
+        }
+    )
+
+    document.getElementById("contactform").addEventListener("submit",function(e){
+        let name = document.getElementById("formname").value.trim();
+    })
+</script>
+</html>
